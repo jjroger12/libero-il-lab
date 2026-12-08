@@ -72,3 +72,6 @@ libero-il-lab/
 | dp_cnn_spatial_s42 | Diffusion-CNN | Spatial | 默认 | - | - | - | M1 |
 | dp_tr_spatial_s42 | Diffusion-Transformer | Spatial | 换 backbone | - | - | - | |
 | act_spatial_s42 | ACT | Spatial | chunk=100 | - | - | - | M1 |
+## 环境
+- GPU: RTX 5080 16GB (sm_120 / Blackwell)
+- Python 3.10 / torch 2.11.0+cu128 / CUDA 12.8
