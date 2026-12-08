@@ -22,7 +22,7 @@
 | 底层 | robomimic + MuJoCo | 原版 modular 结构：config / data / training / eval / logging |
 | 数据集 | lerobot/libero | 1.9GB（MP4 视频编码），40 任务 / 1693 episodes |
 | 实验追踪 | wandb | 训练曲线、超参 sweep、可复现配置 |
-| 环境 | Python 3.10+ / PyTorch 2.x / CUDA | Ubuntu 22.04 兼容 |
+| 环境 | Python 3.12+ / PyTorch 2.x / CUDA | Ubuntu 22.04 兼容 |
 
 > 避坑：LIBERO 在 LeRobot 里用 MuJoCo 渲染，训练前必须设置 `MUJOCO_GL=egl` 这类无头渲染后端，否则容易遇到 GUI 上下文崩溃。
 
@@ -74,4 +74,6 @@ libero-il-lab/
 | act_spatial_s42 | ACT | Spatial | chunk=100 | - | - | - | M1 |
 ## 环境
 - GPU: RTX 5080 16GB (sm_120 / Blackwell)
-- Python 3.10 / torch 2.11.0+cu128 / CUDA 12.8
+- Python 3.12 / torch 2.11.0+cu128 / CUDA 12.8
+- LeRobot HEAD: 6a0137d2ef9c015466a0330c4df25464b7576a36 (pip install -e ".[libero]")
+- MuJoCo 3.8.1, MUJOCO_GL=egl, lerobot-eval/libero CLI verified
