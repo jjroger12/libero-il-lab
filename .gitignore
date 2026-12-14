@@ -56,3 +56,23 @@ Thumbs.db
 logs/
 outputs/
 probes/
+# 运行中间产物与结果
+targets/
+*.result.json
+*_result*.json
+author_result_*.json
+shift_runs.json
+failure_partition.json
+
+# 备份文件
+*.bak
+*.bak_*
+
+# 图片与渲染产物
+*.jpg
+*.jpeg
+*.png
+*.mp4
+
+# 数据文件
+*.parquet
