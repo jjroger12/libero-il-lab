@@ -1,0 +1,58 @@
+nohup: 忽略输入
+[12-14 10:58:44] === chain_78 点火 | GPU 391 MiB ===
+[12-14 10:58:44] FUEL dp task8 <- 49 eps tid=8
+[receipt] dp task8: nas=32 horizon=64 lr=0.0001
+[12-14 11:44:16] DONE train dp task8
+[12-14 11:44:46] L1 smoke5 dp8: Success rate 100.0% (5/5 episodes | 30s
+[12-14 11:47:22] EVAL dp task8: Success rate 100.0% (50/50 episodes
+[12-14 11:47:22] 冒烟门过: dp task8 = 5050/50 -> 放行其余 9 训
+[12-14 11:47:22] FUEL dp task0 <- 43 eps tid=0
+[receipt] dp task0: nas=32 horizon=64 lr=0.0001
+[12-14 12:32:48] DONE train dp task0
+[12-14 12:36:38] EVAL dp task0: Success rate 96.0% (48/50 episodes
+[12-14 12:36:38] FUEL dp task1 <- 48 eps tid=1
+[receipt] dp task1: nas=32 horizon=64 lr=0.0001
+[12-14 13:21:55] DONE train dp task1
+[12-14 13:24:34] EVAL dp task1: Success rate 100.0% (50/50 episodes
+[12-14 13:24:34] FUEL dp task2 <- 47 eps tid=2
+[receipt] dp task2: nas=32 horizon=64 lr=0.0001
+[12-14 14:09:49] DONE train dp task2
+[12-14 14:13:13] EVAL dp task2: Success rate 90.0% (45/50 episodes
+[12-14 14:13:13] FUEL dp task3 <- 36 eps tid=3
+[receipt] dp task3: nas=32 horizon=64 lr=0.0001
+[12-14 14:58:45] DONE train dp task3
+[12-14 15:04:32] EVAL dp task3: Success rate 60.0% (30/50 episodes
+[12-14 15:04:32] FUEL dp task4 <- 46 eps tid=4
+[receipt] dp task4: nas=32 horizon=64 lr=0.0001
+[12-14 15:50:00] DONE train dp task4
+[12-14 15:52:50] EVAL dp task4: Success rate 96.0% (48/50 episodes
+[12-14 15:52:50] FUEL dp task5 <- 33 eps tid=5
+[receipt] dp task5: nas=32 horizon=64 lr=0.0001
+[12-14 16:38:42] DONE train dp task5
+[12-14 16:42:44] EVAL dp task5: Success rate 92.0% (46/50 episodes
+[12-14 16:42:44] FUEL dp task6 <- 40 eps tid=6
+[receipt] dp task6: nas=32 horizon=64 lr=0.0001
+[12-14 17:28:13] DONE train dp task6
+[12-14 17:31:35] EVAL dp task6: Success rate 90.0% (45/50 episodes
+[12-14 17:31:35] FUEL dp task7 <- 50 eps tid=7
+[receipt] dp task7: nas=32 horizon=64 lr=0.0001
+[12-14 18:16:17] DONE train dp task7
+[12-14 18:18:49] EVAL dp task7: Success rate 100.0% (50/50 episodes
+[12-14 18:18:49] FUEL dp task9 <- 36 eps tid=9
+[receipt] dp task9: nas=32 horizon=64 lr=0.0001
+[12-14 19:03:49] DONE train dp task9
+[12-14 19:08:06] EVAL dp task9: Success rate 88.0% (44/50 episodes
+[12-14 19:08:06] DP 十训十评齐 — 进入 c10 尾链
+[12-14 19:08:06] FUEL c10 task1 <- 48 eps tid=1
+[receipt] c10 task1: chunk=10 nas=10
+[12-14 19:42:22] DONE train c10 task1
+[12-14 19:43:40] EVAL c10 task1: Success rate 98.0% (49/50 episodes
+[12-14 19:43:40] FUEL c10 task8 <- 49 eps tid=8
+[receipt] c10 task8: chunk=10 nas=10
+[12-14 20:17:35] DONE train c10 task8
+[12-14 20:18:49] EVAL c10 task8: Success rate 98.0% (49/50 episodes
+[12-14 20:18:49] FUEL c10 task0 <- 43 eps tid=0
+[receipt] c10 task0: chunk=10 nas=10
+[12-14 20:52:23] DONE train c10 task0
+[12-14 20:53:51] EVAL c10 task0: Success rate 98.0% (49/50 episodes
+[12-14 20:53:51] === chain_78 收官: DP×10 + c10×3, 13 训 13 评全落格 ===
