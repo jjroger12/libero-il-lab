@@ -1,0 +1,52 @@
+{
+ "0": [
+  "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/libero/libero/./bddl_files/libero_goal/open_the_middle_drawer_of_the_cabinet.bddl",
+  "open the middle drawer of the cabinet",
+  "open_the_middle_drawer_of_the_cabinet"
+ ],
+ "1": [
+  "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/libero/libero/./bddl_files/libero_goal/put_the_bowl_on_the_stove.bddl",
+  "put the bowl on the stove",
+  "put_the_bowl_on_the_stove"
+ ],
+ "2": [
+  "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/libero/libero/./bddl_files/libero_goal/put_the_wine_bottle_on_top_of_the_cabinet.bddl",
+  "put the wine bottle on top of the cabinet",
+  "put_the_wine_bottle_on_top_of_the_cabinet"
+ ],
+ "3": [
+  "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/libero/libero/./bddl_files/libero_goal/open_the_top_drawer_and_put_the_bowl_inside.bddl",
+  "open the top drawer and put the bowl inside",
+  "open_the_top_drawer_and_put_the_bowl_inside"
+ ],
+ "4": [
+  "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/libero/libero/./bddl_files/libero_goal/put_the_bowl_on_top_of_the_cabinet.bddl",
+  "put the bowl on top of the cabinet",
+  "put_the_bowl_on_top_of_the_cabinet"
+ ],
+ "5": [
+  "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/libero/libero/./bddl_files/libero_goal/push_the_plate_to_the_front_of_the_stove.bddl",
+  "push the plate to the front of the stove",
+  "push_the_plate_to_the_front_of_the_stove"
+ ],
+ "6": [
+  "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/libero/libero/./bddl_files/libero_goal/put_the_cream_cheese_in_the_bowl.bddl",
+  "put the cream cheese in the bowl",
+  "put_the_cream_cheese_in_the_bowl"
+ ],
+ "7": [
+  "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/libero/libero/./bddl_files/libero_goal/turn_on_the_stove.bddl",
+  "turn on the stove",
+  "turn_on_the_stove"
+ ],
+ "8": [
+  "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/libero/libero/./bddl_files/libero_goal/put_the_bowl_on_the_plate.bddl",
+  "put the bowl on the plate",
+  "put_the_bowl_on_the_plate"
+ ],
+ "9": [
+  "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/libero/libero/./bddl_files/libero_goal/put_the_wine_bottle_on_the_rack.bddl",
+  "put the wine bottle on the rack",
+  "put_the_wine_bottle_on_the_rack"
+ ]
+}

@@ -1,0 +1,12 @@
+
+==============================================================
+== 1. 加载 policy 与 preprocessor pipeline (分离对象, 显式串接)
+==============================================================
+policy 设备: cuda:0
+processor 子模块: ['base_input_mapping', 'batch_processor', 'converters', 'delta_action_processor', 'device_processor', 'env_processor', 'factory', 'gamepad_base_processor', 'gym_action_processor', 'hil_processor', 'hold_joints_processor', 'image_augmentation_processor', 'joint_affine_processor', 'joint_reorder_processor', 'keyboard_base_processor', 'migrate_policy_normalization', 'newline_task_processor', 'normalize_processor', 'observation_processor', 'pipeline', 'policy_robot_bridge', 'relative_action_processor', 'rename_processor', 'render_messages_processor', 'tokenizer_processor']
+Pipeline 类: lerobot.processor.batch_processor.PipelineFeatureType
+Traceback (most recent call last):
+  File "/home/ubt/libero-il-lab/probe4.py", line 39, in <module>
+    pre = Pipeline.from_pretrained(*args)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: type object 'PipelineFeatureType' has no attribute 'from_pretrained'

@@ -1,0 +1,33 @@
+[g11] 训练失败, 跳过
+  File "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/huggingface_hub/utils/_http.py", line 295, in hf_request_event_hook
+    raise OfflineModeIsEnabled(
+huggingface_hub.errors.OfflineModeIsEnabled: Cannot reach https://hf-mirror.com/api/datasets/lerobot/libero/refs: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.
+[g12] 训练失败, 跳过
+  File "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/huggingface_hub/utils/_http.py", line 295, in hf_request_event_hook
+    raise OfflineModeIsEnabled(
+huggingface_hub.errors.OfflineModeIsEnabled: Cannot reach https://hf-mirror.com/api/datasets/lerobot/libero/refs: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.
+[g13] 训练失败, 跳过
+  File "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/huggingface_hub/utils/_http.py", line 295, in hf_request_event_hook
+    raise OfflineModeIsEnabled(
+huggingface_hub.errors.OfflineModeIsEnabled: Cannot reach https://hf-mirror.com/api/datasets/lerobot/libero/refs: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.
+[g14] 训练失败, 跳过
+  File "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/huggingface_hub/utils/_http.py", line 295, in hf_request_event_hook
+    raise OfflineModeIsEnabled(
+huggingface_hub.errors.OfflineModeIsEnabled: Cannot reach https://hf-mirror.com/api/datasets/lerobot/libero/refs: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.
+[g15] 训练失败, 跳过
+  File "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/huggingface_hub/utils/_http.py", line 295, in hf_request_event_hook
+    raise OfflineModeIsEnabled(
+huggingface_hub.errors.OfflineModeIsEnabled: Cannot reach https://hf-mirror.com/api/datasets/lerobot/libero/refs: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.
+[g16] 训练失败, 跳过
+  File "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/huggingface_hub/utils/_http.py", line 295, in hf_request_event_hook
+    raise OfflineModeIsEnabled(
+huggingface_hub.errors.OfflineModeIsEnabled: Cannot reach https://hf-mirror.com/api/datasets/lerobot/libero/refs: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.
+[g18] 训练失败, 跳过
+  File "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/huggingface_hub/utils/_http.py", line 295, in hf_request_event_hook
+    raise OfflineModeIsEnabled(
+huggingface_hub.errors.OfflineModeIsEnabled: Cannot reach https://hf-mirror.com/api/datasets/lerobot/libero/refs: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.
+[g19] 训练失败, 跳过
+  File "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/huggingface_hub/utils/_http.py", line 295, in hf_request_event_hook
+    raise OfflineModeIsEnabled(
+huggingface_hub.errors.OfflineModeIsEnabled: Cannot reach https://hf-mirror.com/api/datasets/lerobot/libero/refs: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.
+WRAPPER61 DONE

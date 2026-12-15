@@ -1,0 +1,43 @@
+nohup: 忽略输入
+[bg] 预取清单 18 文件 (按 policy 图像特征过滤)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+Local assets not found. Downloading from HuggingFace Hub...
+Assets already downloaded at /home/ubt/.cache/libero/assets
+[bg] env render pos01 失败: 'OffScreenRenderEnv' object has no attribute 'get_observation'
+[bg] env render pos02 失败: 'OffScreenRenderEnv' object has no attribute 'get_observation'
+[bg] env render pos03 失败: 'OffScreenRenderEnv' object has no attribute 'get_observation'
+[bg] env render pos04 失败: 'OffScreenRenderEnv' object has no attribute 'get_observation'
+[bg] env render pos05 失败: 'OffScreenRenderEnv' object has no attribute 'get_observation'
+[bg] env render pos06 失败: 'OffScreenRenderEnv' object has no attribute 'get_observation'
+[bg] env render pos07 失败: 'OffScreenRenderEnv' object has no attribute 'get_observation'
+[bg] env render pos08 失败: 'OffScreenRenderEnv' object has no attribute 'get_observation'
+[bg] env render pos09 失败: 'OffScreenRenderEnv' object has no attribute 'get_observation'
+[bg] env render pos10 失败: 'OffScreenRenderEnv' object has no attribute 'get_observation'
+You have used a large amount of egress over the last 30 days. To protect our platform health, once you reach your account's max quota, your downloads will be throttled or blocked. If you regularly need more, you may consider upgrading your current user or organization plan to benefit from higher allowances.
+[bg] idx17 ep392 -> targets/frames/idx17.jpg (pyav)
+[bg] idx10 ep379 -> targets/frames/idx10.jpg (pyav)
+[bg] idx11 ep380 -> targets/frames/idx11.jpg (pyav)
+[bg] idx12 ep382 -> targets/frames/idx12.jpg (pyav)
+[bg] idx13 ep384 -> targets/frames/idx13.jpg (pyav)
+[bg] idx14 ep385 -> targets/frames/idx14.jpg (pyav)
+[bg] idx15 ep386 -> targets/frames/idx15.jpg (pyav)
+[bg] idx16 ep388 -> targets/frames/idx16.jpg (pyav)
+[bg] idx18 ep398 -> targets/frames/idx18.jpg (pyav)
+[bg] idx19 ep399 -> targets/frames/idx19.jpg (pyav)
+[bg] 预取 todo: 0
+[bg] PREFETCH DONE (0)
+BG DONE
+Exception ignored in: <function MjRenderContext.__del__ at 0x7670b2593b00>
+Traceback (most recent call last):
+  File "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/robosuite/utils/binding_utils.py", line 199, in __del__
+  File "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/robosuite/renderers/context/egl_context.py", line 149, in free
+  File "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/OpenGL/error.py", line 230, in glCheckError
+OpenGL.raw.EGL._errors.EGLError: <exception str() failed>
+Exception ignored in: <function EGLGLContext.__del__ at 0x7670b25939c0>
+Traceback (most recent call last):
+  File "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/robosuite/renderers/context/egl_context.py", line 155, in __del__
+  File "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/robosuite/renderers/context/egl_context.py", line 149, in free
+  File "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/OpenGL/error.py", line 230, in glCheckError
+OpenGL.raw.EGL._errors.EGLError: <exception str() failed>

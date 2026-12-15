@@ -1,0 +1,122 @@
+WARNING 2026-12-10 17:04:50 figs/eval.py:78 No job name provided, using 'libero_act' as job name.
+INFO 2026-12-10 17:04:50 bot_eval.py:813 {'env': {'camera_name': 'agentview_image,robot0_eye_in_hand_image',
+         'camera_name_mapping': None,
+         'control_mode': 'relative',
+         'disable_env_checker': True,
+         'episode_length': None,
+         'features': {},
+         'features_map': {},
+         'fps': 20,
+         'hard_reset': True,
+         'init_states': True,
+         'is_libero_plus': False,
+         'max_parallel_tasks': 1,
+         'obs_type': 'pixels_agent_pos',
+         'observation_height': 256,
+         'observation_width': 256,
+         'render_mode': 'rgb_array',
+         'server': None,
+         'task': 'libero_goal',
+         'task_ids': [10]},
+ 'eval': {'batch_size': 1,
+          'max_episode_steps': None,
+          'n_episodes': 50,
+          'recording': False,
+          'recording_private': False,
+          'recording_repo_id': None,
+          'use_async_envs': True},
+ 'job_name': 'libero_act',
+ 'output_dir': PosixPath('outputs/eval_goal_10_1210_1704'),
+ 'policy': {'chunk_size': 100,
+            'device': 'cuda',
+            'dim_feedforward': 3200,
+            'dim_model': 512,
+            'dropout': 0.1,
+            'dtype': None,
+            'feedforward_activation': 'relu',
+            'input_features': {'observation.images.image': {'shape': (3,
+                                                                      256,
+                                                                      256),
+                                                            'type': <FeatureType.VISUAL: 'VISUAL'>},
+                               'observation.images.image2': {'shape': (3,
+                                                                       256,
+                                                                       256),
+                                                             'type': <FeatureType.VISUAL: 'VISUAL'>},
+                               'observation.state': {'shape': (8,),
+                                                     'type': <FeatureType.STATE: 'STATE'>}},
+            'kl_weight': 10.0,
+            'latent_dim': 32,
+            'license': None,
+            'n_action_steps': 10,
+            'n_decoder_layers': 1,
+            'n_encoder_layers': 4,
+            'n_heads': 8,
+            'n_obs_steps': 1,
+            'n_vae_encoder_layers': 4,
+            'normalization_mapping': {'ACTION': <NormalizationMode.MEAN_STD: 'MEAN_STD'>,
+                                      'STATE': <NormalizationMode.MEAN_STD: 'MEAN_STD'>,
+                                      'VISUAL': <NormalizationMode.MEAN_STD: 'MEAN_STD'>},
+            'optimizer_fused': None,
+            'optimizer_lr': 1e-05,
+            'optimizer_lr_backbone': 1e-05,
+            'optimizer_weight_decay': 0.0001,
+            'output_features': {'action': {'shape': (7,),
+                                           'type': <FeatureType.ACTION: 'ACTION'>}},
+            'pre_norm': False,
+            'pretrained_backbone_weights': 'ResNet18_Weights.IMAGENET1K_V1',
+            'pretrained_path': PosixPath('outputs/variants/n10_author'),
+            'pretrained_revision': None,
+            'private': None,
+            'push_to_hub': False,
+            'replace_final_stride_with_dilation': 0,
+            'repo_id': None,
+            'tags': None,
+            'temporal_ensemble_coeff': None,
+            'trust_remote_code': False,
+            'use_amp': False,
+            'use_peft': False,
+            'use_vae': True,
+            'vision_backbone': 'resnet18'},
+ 'rename_map': {},
+ 'seed': 1000,
+ 'tf32': True,
+ 'trust_remote_code': False}
+INFO 2026-12-10 17:04:50 bot_eval.py:835 Output dir: outputs/eval_goal_10_1210_1704
+INFO 2026-12-10 17:04:50 bot_eval.py:837 Making environment (batch_size=1, async=True).
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+WARNING 2026-12-10 17:04:50 e/__init__.py:7 No private macro file found!
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+WARNING 2026-12-10 17:04:50 e/__init__.py:8 It is recommended to use a private macro file
+[robosuite WARNING] To setup, run: python /home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+WARNING 2026-12-10 17:04:50 e/__init__.py:9 To setup, run: python /home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py
+INFO 2026-12-10 17:04:50 tesupport.py:24 No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+INFO 2026-12-10 17:04:50 s/libero.py:510 Creating LIBERO envs | suites=['libero_goal'] | n_envs(per task)=1 | init_states=True
+INFO 2026-12-10 17:04:50 s/libero.py:517 Restricting to task_ids=[10]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Traceback (most recent call last):
+  File "/home/ubt/miniconda3/envs/libero-il/bin/lerobot-eval", line 6, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/ubt/lerobot/src/lerobot/scripts/lerobot_eval.py", line 1248, in main
+    eval_main()
+  File "/home/ubt/lerobot/src/lerobot/configs/parser.py", line 473, in wrapper_inner
+    response = fn(cfg, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubt/lerobot/src/lerobot/scripts/lerobot_eval.py", line 838, in eval_main
+    envs = make_env(
+           ^^^^^^^^^
+  File "/home/ubt/lerobot/src/lerobot/envs/factory.py", line 122, in make_env
+    descriptor, make = _env_factory(cfg, n_envs, use_async_envs, groups[0] if groups else None)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubt/lerobot/src/lerobot/envs/factory.py", line 230, in _env_factory
+    first = [LocalVectorEnv(sim, n_envs, task_group, task_id, parallel)]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubt/lerobot/src/lerobot/sim/local_vector_env.py", line 338, in __init__
+    factories = integration.env_fns(task=task, n_envs=num_envs, **options)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubt/lerobot/src/lerobot/sim/integrations/libero.py", line 523, in env_fns
+    selected = _select_task_ids(total, task_ids_filter)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubt/lerobot/src/lerobot/sim/integrations/libero.py", line 79, in _select_task_ids
+    raise ValueError(f"task_id {t} out of range [0, {total_tasks - 1}].")
+ValueError: task_id 10 out of range [0, 9].

@@ -1,0 +1,406 @@
+{
+  "per_task": [
+    {
+      "task_group": "libero_goal",
+      "task_id": 0,
+      "metrics": {
+        "sum_rewards": [
+          0.0
+        ],
+        "max_rewards": [
+          0.0
+        ],
+        "successes": [
+          false
+        ],
+        "video_paths": [
+          "outputs/index_sweep/videos/libero_goal_0/eval_episode_0.mp4"
+        ],
+        "predicted_video_paths": [],
+        "per_episode": [
+          {
+            "episode_ix": 0,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1000
+          }
+        ]
+      },
+      "n_episodes": 1,
+      "n_success": 0,
+      "pc_success": 0.0,
+      "pc_success_ci95": [
+        0.0,
+        79.34506856227625
+      ]
+    },
+    {
+      "task_group": "libero_goal",
+      "task_id": 1,
+      "metrics": {
+        "sum_rewards": [
+          0.0
+        ],
+        "max_rewards": [
+          0.0
+        ],
+        "successes": [
+          false
+        ],
+        "video_paths": [
+          "outputs/index_sweep/videos/libero_goal_1/eval_episode_0.mp4"
+        ],
+        "predicted_video_paths": [],
+        "per_episode": [
+          {
+            "episode_ix": 0,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1000
+          }
+        ]
+      },
+      "n_episodes": 1,
+      "n_success": 0,
+      "pc_success": 0.0,
+      "pc_success_ci95": [
+        0.0,
+        79.34506856227625
+      ]
+    },
+    {
+      "task_group": "libero_goal",
+      "task_id": 2,
+      "metrics": {
+        "sum_rewards": [
+          0.0
+        ],
+        "max_rewards": [
+          0.0
+        ],
+        "successes": [
+          false
+        ],
+        "video_paths": [
+          "outputs/index_sweep/videos/libero_goal_2/eval_episode_0.mp4"
+        ],
+        "predicted_video_paths": [],
+        "per_episode": [
+          {
+            "episode_ix": 0,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1000
+          }
+        ]
+      },
+      "n_episodes": 1,
+      "n_success": 0,
+      "pc_success": 0.0,
+      "pc_success_ci95": [
+        0.0,
+        79.34506856227625
+      ]
+    },
+    {
+      "task_group": "libero_goal",
+      "task_id": 3,
+      "metrics": {
+        "sum_rewards": [
+          0.0
+        ],
+        "max_rewards": [
+          0.0
+        ],
+        "successes": [
+          false
+        ],
+        "video_paths": [
+          "outputs/index_sweep/videos/libero_goal_3/eval_episode_0.mp4"
+        ],
+        "predicted_video_paths": [],
+        "per_episode": [
+          {
+            "episode_ix": 0,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1000
+          }
+        ]
+      },
+      "n_episodes": 1,
+      "n_success": 0,
+      "pc_success": 0.0,
+      "pc_success_ci95": [
+        0.0,
+        79.34506856227625
+      ]
+    },
+    {
+      "task_group": "libero_goal",
+      "task_id": 4,
+      "metrics": {
+        "sum_rewards": [
+          0.0
+        ],
+        "max_rewards": [
+          0.0
+        ],
+        "successes": [
+          false
+        ],
+        "video_paths": [
+          "outputs/index_sweep/videos/libero_goal_4/eval_episode_0.mp4"
+        ],
+        "predicted_video_paths": [],
+        "per_episode": [
+          {
+            "episode_ix": 0,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1000
+          }
+        ]
+      },
+      "n_episodes": 1,
+      "n_success": 0,
+      "pc_success": 0.0,
+      "pc_success_ci95": [
+        0.0,
+        79.34506856227625
+      ]
+    },
+    {
+      "task_group": "libero_goal",
+      "task_id": 5,
+      "metrics": {
+        "sum_rewards": [
+          0.0
+        ],
+        "max_rewards": [
+          0.0
+        ],
+        "successes": [
+          false
+        ],
+        "video_paths": [
+          "outputs/index_sweep/videos/libero_goal_5/eval_episode_0.mp4"
+        ],
+        "predicted_video_paths": [],
+        "per_episode": [
+          {
+            "episode_ix": 0,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1000
+          }
+        ]
+      },
+      "n_episodes": 1,
+      "n_success": 0,
+      "pc_success": 0.0,
+      "pc_success_ci95": [
+        0.0,
+        79.34506856227625
+      ]
+    },
+    {
+      "task_group": "libero_goal",
+      "task_id": 6,
+      "metrics": {
+        "sum_rewards": [
+          0.0
+        ],
+        "max_rewards": [
+          0.0
+        ],
+        "successes": [
+          false
+        ],
+        "video_paths": [
+          "outputs/index_sweep/videos/libero_goal_6/eval_episode_0.mp4"
+        ],
+        "predicted_video_paths": [],
+        "per_episode": [
+          {
+            "episode_ix": 0,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1000
+          }
+        ]
+      },
+      "n_episodes": 1,
+      "n_success": 0,
+      "pc_success": 0.0,
+      "pc_success_ci95": [
+        0.0,
+        79.34506856227625
+      ]
+    },
+    {
+      "task_group": "libero_goal",
+      "task_id": 7,
+      "metrics": {
+        "sum_rewards": [
+          0.0
+        ],
+        "max_rewards": [
+          0.0
+        ],
+        "successes": [
+          false
+        ],
+        "video_paths": [
+          "outputs/index_sweep/videos/libero_goal_7/eval_episode_0.mp4"
+        ],
+        "predicted_video_paths": [],
+        "per_episode": [
+          {
+            "episode_ix": 0,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1000
+          }
+        ]
+      },
+      "n_episodes": 1,
+      "n_success": 0,
+      "pc_success": 0.0,
+      "pc_success_ci95": [
+        0.0,
+        79.34506856227625
+      ]
+    },
+    {
+      "task_group": "libero_goal",
+      "task_id": 8,
+      "metrics": {
+        "sum_rewards": [
+          0.0
+        ],
+        "max_rewards": [
+          0.0
+        ],
+        "successes": [
+          false
+        ],
+        "video_paths": [
+          "outputs/index_sweep/videos/libero_goal_8/eval_episode_0.mp4"
+        ],
+        "predicted_video_paths": [],
+        "per_episode": [
+          {
+            "episode_ix": 0,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1000
+          }
+        ]
+      },
+      "n_episodes": 1,
+      "n_success": 0,
+      "pc_success": 0.0,
+      "pc_success_ci95": [
+        0.0,
+        79.34506856227625
+      ]
+    },
+    {
+      "task_group": "libero_goal",
+      "task_id": 9,
+      "metrics": {
+        "sum_rewards": [
+          0.0
+        ],
+        "max_rewards": [
+          0.0
+        ],
+        "successes": [
+          false
+        ],
+        "video_paths": [
+          "outputs/index_sweep/videos/libero_goal_9/eval_episode_0.mp4"
+        ],
+        "predicted_video_paths": [],
+        "per_episode": [
+          {
+            "episode_ix": 0,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1000
+          }
+        ]
+      },
+      "n_episodes": 1,
+      "n_success": 0,
+      "pc_success": 0.0,
+      "pc_success_ci95": [
+        0.0,
+        79.34506856227625
+      ]
+    }
+  ],
+  "per_group": {
+    "libero_goal": {
+      "avg_sum_reward": 0.0,
+      "avg_max_reward": 0.0,
+      "pc_success": 0.0,
+      "n_episodes": 10,
+      "n_success": 0,
+      "pc_success_ci95": [
+        2.7755575615628914e-15,
+        27.753279986288916
+      ],
+      "video_paths": [
+        "outputs/index_sweep/videos/libero_goal_0/eval_episode_0.mp4",
+        "outputs/index_sweep/videos/libero_goal_1/eval_episode_0.mp4",
+        "outputs/index_sweep/videos/libero_goal_2/eval_episode_0.mp4",
+        "outputs/index_sweep/videos/libero_goal_3/eval_episode_0.mp4",
+        "outputs/index_sweep/videos/libero_goal_4/eval_episode_0.mp4",
+        "outputs/index_sweep/videos/libero_goal_5/eval_episode_0.mp4",
+        "outputs/index_sweep/videos/libero_goal_6/eval_episode_0.mp4",
+        "outputs/index_sweep/videos/libero_goal_7/eval_episode_0.mp4",
+        "outputs/index_sweep/videos/libero_goal_8/eval_episode_0.mp4",
+        "outputs/index_sweep/videos/libero_goal_9/eval_episode_0.mp4"
+      ],
+      "predicted_video_paths": []
+    }
+  },
+  "overall": {
+    "avg_sum_reward": 0.0,
+    "avg_max_reward": 0.0,
+    "pc_success": 0.0,
+    "n_episodes": 10,
+    "n_success": 0,
+    "pc_success_ci95": [
+      2.7755575615628914e-15,
+      27.753279986288916
+    ],
+    "eval_s": 47.115163803100586,
+    "eval_ep_s": 4.711516427993774,
+    "video_paths": [
+      "outputs/index_sweep/videos/libero_goal_0/eval_episode_0.mp4",
+      "outputs/index_sweep/videos/libero_goal_1/eval_episode_0.mp4",
+      "outputs/index_sweep/videos/libero_goal_2/eval_episode_0.mp4",
+      "outputs/index_sweep/videos/libero_goal_3/eval_episode_0.mp4",
+      "outputs/index_sweep/videos/libero_goal_4/eval_episode_0.mp4",
+      "outputs/index_sweep/videos/libero_goal_5/eval_episode_0.mp4",
+      "outputs/index_sweep/videos/libero_goal_6/eval_episode_0.mp4",
+      "outputs/index_sweep/videos/libero_goal_7/eval_episode_0.mp4",
+      "outputs/index_sweep/videos/libero_goal_8/eval_episode_0.mp4",
+      "outputs/index_sweep/videos/libero_goal_9/eval_episode_0.mp4"
+    ],
+    "predicted_video_paths": []
+  }
+}

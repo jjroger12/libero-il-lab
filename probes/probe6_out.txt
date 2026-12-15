@@ -1,0 +1,57 @@
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+WARNING:robosuite_logs:No private macro file found!
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+WARNING:robosuite_logs:It is recommended to use a private macro file
+[robosuite WARNING] To setup, run: python /home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+WARNING:robosuite_logs:To setup, run: python /home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py
+
+==============================================================
+== 1. 加载 policy
+==============================================================
+policy 设备: cuda:0
+
+==============================================================
+== 2. 正确加载 pipeline (补上 config_filename)
+==============================================================
+签名: (pretrained_model_name_or_path: 'str | Path', config_filename: 'str', *, force_download: 'bool' = False, resume_download: 'bool | None' = None, proxies: 'dict[str, str] | None' = None, token: 'str | bool | None' = None, cache_dir: 'str | Path | None' = None, local_files_only: 'bool' = False, revision: 'str | None' = None, overrides: 'dict[str, Any] | None' = None, to_transition: 'Callable[[TInput], EnvTransition] | None' = None, to_output: 'Callable[[EnvTransition], TOutput] | None' = None, trust_remote_code: 'bool' = False, **kwargs) -> 'DataProcessorPipeline[TInput, TOutput]'
+加载成功: config_filename = policy_preprocessor.json
+steps: ['RenameObservationsProcessorStep', 'AddBatchDimensionProcessorStep', 'DeviceProcessorStep', 'NormalizerProcessorStep']
+normalizer.stats: 2 键, image 键: ['observation.images.image', 'observation.images.image2']
+normalizer._tensor_stats: 2 键, image 键: ['observation.images.image', 'observation.images.image2']
+
+==============================================================
+== 3. 观测 + 手工训练格式构造
+==============================================================
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Local assets not found. Downloading from HuggingFace Hub...
+Assets already downloaded at /home/ubt/.cache/libero/assets
+
+==============================================================
+== 4. 管线预处理结果 vs 手工训练格式 (逐键对比)
+==============================================================
+pre() 失败: RuntimeError The size of tensor a (256) must match the size of tensor b (3) at non-singleton dimension 1
+
+==============================================================
+== 5. 双路径动作对比 + 敏感度
+==============================================================
+[pipe-real] 失败: RuntimeError: The size of tensor a (256) must match the size of tensor b (3) at non-singleton dimension 1
+[pipe-zeros] 失败: RuntimeError: The size of tensor a (256) must match the size of tensor b (3) at non-singleton dimension 1
+[pipe-noise] 失败: RuntimeError: The size of tensor a (256) must match the size of tensor b (3) at non-singleton dimension 1
+[manual-real] action[:7] = [ 1.006   0.2015  0.6029 -0.3588  0.0409  0.4057 -0.5845]
+[manual-zeros] action[:7] = [ 0.0179 -0.147   0.2445  0.1965  0.7609 -0.1341 -0.1144]
+[manual-noise] action[:7] = [ 0.3194 -0.0558  0.2713  0.1046  0.6     0.3502  0.4471]
+manual max|real-zeros| = 0.9881 → 视觉有效应
+manual max|real-noise| = 1.0316 → 视觉有效应
+双路径动作对比失败: RuntimeError The size of tensor a (256) must match the size of tensor b (3) at non-singleton dimension 1
+
+==============================================================
+== 6. 手工格式整集 rollout (1 集, 最多 300 步, 与 eval 唯一差别=输入格式)
+==============================================================
+Traceback (most recent call last):
+  File "/home/ubt/libero-il-lab/probe6.py", line 186, in <module>
+    ret = env_step(predict(obs, "manual"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubt/libero-il-lab/probe6.py", line 168, in env_step
+    cands = [("torch(1,A)cuda", a.reshape(1, -1).to("cuda")),
+                                ^^^^^^^^^^^^^^^^^^^
+AttributeError: 'numpy.ndarray' object has no attribute 'to'

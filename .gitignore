@@ -1,78 +1,11 @@
-# ---- Python ----
 __pycache__/
-*.py[cod]
-*$py.class
-*.egg-info/
-.eggs/
-build/
-dist/
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-.ipynb_checkpoints/
-
-# ---- 虚拟环境 ----
-.venv/
-venv/
-env/
-
-# ---- 密钥 / 本地配置（绝不入库）----
-.env
-.env.*
-*.key
-*.pem
-secrets/
-configs/local*.yaml
-
-# ---- 模型权重 / 数据集 / 大文件 ----
-experiments/checkpoints/
-experiments/logs/
-*.ckpt
-*.pth
-*.pt
-*.safetensors
-*.h5
-*.hdf5
-data/
-datasets/
-*.mp4
-*.mp3
-*.gif
-!docs/assets/*.gif
-
-# ---- wandb / 实验产物 ----
+*.pyc
+checkpoints/
+outputs/eval_*/
+outputs/batch79/.lock
 wandb/
-wandb/run-*
-*.wandb
-
-# ---- IDE / 系统 ----
-.vscode/
-.idea/
-.DS_Store
-Thumbs.db
-
-# ---- 日志 ----
-*.log
-logs/
-outputs/
-probes/
-# 运行中间产物与结果
-targets/
-*.result.json
-*_result*.json
-author_result_*.json
-shift_runs.json
-failure_partition.json
-
-# 备份文件
-*.bak
-*.bak_*
-
-# 图片与渲染产物
-*.jpg
-*.jpeg
-*.png
 *.mp4
-
-# 数据文件
+*.safetensors
+*.jpg
 *.parquet
+*.bak_*

@@ -1,0 +1,3 @@
+[author] 无变体, 跳过
+[task8@n10] rc=0 INFO 2026-12-10 15:56:21 bot_eval.py:912 Success rate 98.0% (49/50 episodes, 95% Wilson interval 89.5% to 99.6%)
+WRAPPER DONE

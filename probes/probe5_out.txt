@@ -1,0 +1,49 @@
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+WARNING:robosuite_logs:No private macro file found!
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+WARNING:robosuite_logs:It is recommended to use a private macro file
+[robosuite WARNING] To setup, run: python /home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+WARNING:robosuite_logs:To setup, run: python /home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py
+
+==============================================================
+== 1. 加载 policy
+==============================================================
+policy 设备: cuda:0
+
+==============================================================
+== 2. 精确定位并加载 preprocessor pipeline
+==============================================================
+带 from_pretrained 的类: [('lerobot.processor.pipeline', 'DataProcessorPipeline')]
+选用: lerobot.processor.pipeline.DataProcessorPipeline
+签名不符 {'name': 'policy_preprocessor'} : DataProcessorPipeline.from_pretrained() missing 1 required positional argument: 'config_filename'
+签名不符 {} : DataProcessorPipeline.from_pretrained() missing 1 required positional argument: 'config_filename'
+!! pipeline 未能加载, 跳过 3~5 节, 直接看第 6 节手工测试
+
+==============================================================
+== 3. 真实观测
+==============================================================
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Local assets not found. Downloading from HuggingFace Hub...
+Assets already downloaded at /home/ubt/.cache/libero/assets
+--- 预处理前 ---
+observation.images.image: (1, 256, 256, 3) torch.uint8 min=0 max=232
+observation.images.image2: (1, 256, 256, 3) torch.uint8 min=0 max=227
+
+==============================================================
+== 4. 管线路径: 预处理后形态 + 视觉敏感度
+==============================================================
+
+==============================================================
+== 5. 动作 z 分数 (对照训练动作统计量)
+==============================================================
+
+==============================================================
+== 6. 兜底: 手工按训练格式构造输入, 直接测策略权重
+==============================================================
+[manual-real] action[:7] = [ 1.006   0.2015  0.6029 -0.3588  0.0409  0.4057 -0.5845]
+[manual-zeros] action[:7] = [ 0.0179 -0.147   0.2445  0.1965  0.7609 -0.1341 -0.1144]
+[manual-noise] action[:7] = [ 0.4029 -0.0754  0.3291  0.0915  0.6374  0.2129  0.4388]
+manual max|real-zeros| = 0.9881 → 视觉有效应
+manual max|real-noise| = 1.0233 → 视觉有效应
+
+完成

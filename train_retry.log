@@ -1,0 +1,2 @@
+=== 尝试 1: steps=1900 out=outputs/train_task8_b128 11:42:12 ===
+=== 训练正常结束 (rc=0 且 checkpoint 已验证): outputs/train_task8_b128 12:18:06 ===

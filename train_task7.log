@@ -1,0 +1,8 @@
+[lab] use_imagenet_stats=false | num_workers=0 | 纯 argv 路径
+Traceback (most recent call last):
+  File "/home/ubt/libero-il-lab/run_train.py", line 59, in <module>
+    main()
+  File "/home/ubt/libero-il-lab/run_train.py", line 46, in main
+    "--dataset.episodes=" + json.dumps(tt["episodes"], separators=(",", ":")),
+                                       ~~^^^^^^^^^^^^
+KeyError: 'episodes'

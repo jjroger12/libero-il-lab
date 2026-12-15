@@ -1,0 +1,323 @@
+[lab] use_imagenet_stats=false | num_workers=2 | 纯 argv 路径
+WARNING:lerobot.utils.import_utils:Could not load this library: /home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/torchcodec/libtorchcodec_image.so
+'torchcodec' is installed but cannot decode videos (see the error above). Falling back to 'pyav' as a default decoder.
+WARNING:lerobot.utils.import_utils:Could not load this library: /home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/torchcodec/libtorchcodec_image.so
+'torchcodec' is installed but cannot decode videos (see the error above). Falling back to 'pyav' as a default decoder.
+WARNING:lerobot.configs.policies:Device 'None' is not available. Switching to 'cuda'.
+INFO 2026-12-10 13:40:11 ot_train.py:574 {'accelerator': {'activation_checkpointing': {'mode': <ActivationCheckpointingMode.NONE: 'none'>},
+                 'compile': {'backend': 'inductor',
+                             'enabled': False,
+                             'mode': None,
+                             'regional': True},
+                 'ddp': {'find_unused_parameters': True,
+                         'gradient_as_bucket_view': False,
+                         'static_graph': False},
+                 'fsdp': {'cpu_offload': False,
+                          'ignored_modules': None,
+                          'min_num_params': None,
+                          'mixed_precision_policy': {'cast_forward_inputs': True,
+                                                     'output_dtype': None,
+                                                     'param_dtype': None,
+                                                     'reduce_dtype': None},
+                          'reshard_after_forward': True,
+                          'wrap_modules': None},
+                 'grad_scaler': {'backoff_factor': 0.5,
+                                 'growth_factor': 2.0,
+                                 'growth_interval': 2000,
+                                 'init_scale': 65536.0},
+                 'gradient_accumulation': {'steps': 1,
+                                           'sync_each_batch': False},
+                 'init_process_group': {'backend': 'nccl',
+                                        'init_method': None,
+                                        'timeout': None},
+                 'mixed_precision': 'no'},
+ 'batch_size': 128,
+ 'checkpoint_format': <CheckpointFormat.SAFETENSORS: 'safetensors'>,
+ 'checkpoint_path': None,
+ 'cudnn_deterministic': False,
+ 'dataloader_multiprocessing_context': 'spawn',
+ 'dataset': {'depth_output_unit': 'mm',
+             'episodes': [392,
+                          394,
+                          395,
+                          401,
+                          415,
+                          424,
+                          445,
+                          455,
+                          495,
+                          500,
+                          524,
+                          530,
+                          544,
+                          545,
+                          550,
+                          557,
+                          558,
+                          565,
+                          580,
+                          598,
+                          604,
+                          612,
+                          616,
+                          618,
+                          629,
+                          637,
+                          641,
+                          643,
+                          649,
+                          673,
+                          676,
+                          688,
+                          691,
+                          692,
+                          704,
+                          707,
+                          721,
+                          740,
+                          741,
+                          747,
+                          751,
+                          763,
+                          764,
+                          786,
+                          789,
+                          796,
+                          804,
+                          805],
+             'eval_split': 0.0,
+             'exclude_episodes': None,
+             'image_transforms': {'backend': 'dataloader',
+                                  'enable': False,
+                                  'gpu_chunk_size': 32,
+                                  'gpu_compile': True,
+                                  'max_num_transforms': 3,
+                                  'random_order': False,
+                                  'tfs': {'affine': {'kwargs': {'degrees': [-5.0,
+                                                                            5.0],
+                                                                'translate': [0.05,
+                                                                              0.05]},
+                                                     'type': 'RandomAffine',
+                                                     'weight': 1.0},
+                                          'brightness': {'kwargs': {'brightness': [0.8,
+                                                                                   1.2]},
+                                                         'type': 'ColorJitter',
+                                                         'weight': 1.0},
+                                          'contrast': {'kwargs': {'contrast': [0.8,
+                                                                               1.2]},
+                                                       'type': 'ColorJitter',
+                                                       'weight': 1.0},
+                                          'hue': {'kwargs': {'hue': [-0.05,
+                                                                     0.05]},
+                                                  'type': 'ColorJitter',
+                                                  'weight': 1.0},
+                                          'saturation': {'kwargs': {'saturation': [0.5,
+                                                                                   1.5]},
+                                                         'type': 'ColorJitter',
+                                                         'weight': 1.0},
+                                          'sharpness': {'kwargs': {'sharpness': [0.5,
+                                                                                 1.5]},
+                                                        'type': 'SharpnessJitter',
+                                                        'weight': 1.0}}},
+             'repo_id': 'lerobot/libero',
+             'repo_type': 'dataset',
+             'return_uint8': False,
+             'revision': None,
+             'root': None,
+             'storage_options': None,
+             'streaming': False,
+             'streaming_byte_budget_gb': 8.0,
+             'streaming_decode_threads': 2,
+             'streaming_decoded_queue_size': 8,
+             'streaming_episode_pool_size': None,
+             'streaming_native_http_connections': None,
+             'streaming_native_http_subranges': 1,
+             'streaming_prefetch_episodes': 8,
+             'streaming_sampling_strategy': <StreamingSamplingStrategy.REMAINING: 'remaining'>,
+             'streaming_sidecar_lock_timeout_s': 1800,
+             'use_imagenet_stats': False,
+             'video_backend': 'pyav',
+             'video_decoder_cache_size': None},
+ 'ema': None,
+ 'env': {'camera_name': 'agentview_image,robot0_eye_in_hand_image',
+         'camera_name_mapping': None,
+         'control_mode': 'relative',
+         'disable_env_checker': True,
+         'episode_length': None,
+         'features': {},
+         'features_map': {},
+         'fps': 20,
+         'hard_reset': True,
+         'init_states': True,
+         'is_libero_plus': False,
+         'max_parallel_tasks': 1,
+         'obs_type': 'pixels_agent_pos',
+         'observation_height': 360,
+         'observation_width': 360,
+         'render_mode': 'rgb_array',
+         'server': None,
+         'task': 'libero_goal',
+         'task_ids': [1],
+         'type': 'libero'},
+ 'env_eval_freq': 20000,
+ 'eval': {'batch_size': 22,
+          'max_episode_steps': None,
+          'n_episodes': 50,
+          'recording': False,
+          'recording_private': False,
+          'recording_repo_id': None,
+          'use_async_envs': True},
+ 'eval_steps': 0,
+ 'job': {'detach': False,
+         'image': 'huggingface/lerobot-gpu:latest',
+         'tags': [],
+         'target': None,
+         'timeout': '2d'},
+ 'job_name': 'libero_act',
+ 'log_freq': 200,
+ 'max_eval_samples': 0,
+ 'num_workers': 2,
+ 'optimizer': {'betas': [0.9, 0.999],
+               'eps': 1e-08,
+               'fused': None,
+               'grad_clip_norm': 10.0,
+               'lr': 1e-05,
+               'type': 'adamw',
+               'weight_decay': 0.0001},
+ 'output_dir': 'outputs/smoke_w2b',
+ 'parallelism': {'cfg_parallel': 1,
+                 'context_parallel': {'ring_degree': 1, 'ulysses_degree': 1},
+                 'dp_replicate': 1,
+                 'dp_shard': 1},
+ 'peft': None,
+ 'persistent_workers': True,
+ 'policy': {'chunk_size': 100,
+            'device': 'cuda',
+            'dim_feedforward': 3200,
+            'dim_model': 512,
+            'dropout': 0.1,
+            'dtype': None,
+            'feedforward_activation': 'relu',
+            'input_features': {},
+            'kl_weight': 10.0,
+            'latent_dim': 32,
+            'license': None,
+            'n_action_steps': 100,
+            'n_decoder_layers': 1,
+            'n_encoder_layers': 4,
+            'n_heads': 8,
+            'n_obs_steps': 1,
+            'n_vae_encoder_layers': 4,
+            'normalization_mapping': {'ACTION': <NormalizationMode.MEAN_STD: 'MEAN_STD'>,
+                                      'STATE': <NormalizationMode.MEAN_STD: 'MEAN_STD'>,
+                                      'VISUAL': <NormalizationMode.MEAN_STD: 'MEAN_STD'>},
+            'optimizer_fused': None,
+            'optimizer_lr': 1e-05,
+            'optimizer_lr_backbone': 1e-05,
+            'optimizer_weight_decay': 0.0001,
+            'output_features': {},
+            'pre_norm': False,
+            'pretrained_backbone_weights': 'ResNet18_Weights.IMAGENET1K_V1',
+            'pretrained_path': None,
+            'pretrained_revision': None,
+            'private': None,
+            'push_to_hub': False,
+            'replace_final_stride_with_dilation': False,
+            'repo_id': None,
+            'tags': None,
+            'temporal_ensemble_coeff': None,
+            'trust_remote_code': False,
+            'type': 'act',
+            'use_amp': False,
+            'use_peft': False,
+            'use_vae': True,
+            'vision_backbone': 'resnet18'},
+ 'prefetch_factor': 4,
+ 'rename_map': {},
+ 'resume': False,
+ 'reward_model': None,
+ 'sample_weighting': None,
+ 'save_checkpoint': True,
+ 'save_checkpoint_to_hub': False,
+ 'save_freq': 9999,
+ 'scheduler': None,
+ 'seed': 1000,
+ 'steps': 150,
+ 'tf32': True,
+ 'tolerance_s': 0.0001,
+ 'trackio': {'capture_console': True,
+             'disable_artifact': True,
+             'enable': False,
+             'private': None,
+             'project': 'lerobot',
+             'resume': None,
+             'run_name': None,
+             'space_id': None},
+ 'use_policy_training_preset': True}
+INFO 2026-12-10 13:40:11 ot_train.py:581 Logs will be saved locally.
+INFO 2026-12-10 13:40:11 ot_train.py:598 Creating dataset
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 2795.27it/s]
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 2102.41it/s]
+INFO 2026-12-10 13:40:13 ot_train.py:637 Creating policy
+INFO 2026-12-10 13:40:13 ot_train.py:732 Creating optimizer and scheduler
+INFO 2026-12-10 13:40:13 ot_train.py:801 Output dir: outputs/smoke_w2b
+INFO 2026-12-10 13:40:13 ot_train.py:803 cfg.env.task='libero_goal'
+INFO 2026-12-10 13:40:13 ot_train.py:804 Creating environment processors
+INFO 2026-12-10 13:40:13 ot_train.py:808 cfg.steps=150 (150)
+INFO 2026-12-10 13:40:13 ot_train.py:809 dataset.num_frames=4854 (5K)
+INFO 2026-12-10 13:40:13 ot_train.py:810 dataset.num_episodes=48
+INFO 2026-12-10 13:40:13 ot_train.py:811 Effective batch size: 128 x 1 dp workers x 1 grad accum = 128 (topology: dp_replicate=1, dp_shard=1)
+INFO 2026-12-10 13:40:13 ot_train.py:816 num_learnable_params=51600263 (52M)
+INFO 2026-12-10 13:40:13 ot_train.py:817 num_total_params=51600263 (52M)
+Training:   0%|          | 0/150 [00:00<?, ?step/s]INFO 2026-12-10 13:40:13 ot_train.py:865 Start offline training on a fixed dataset, with effective batch size: 128
+usage: run_train.py [-h] --steps STEPS [--batch_size BATCH_SIZE] --output_dir
+                    OUTPUT_DIR [--save_freq SAVE_FREQ]
+                    [--num_workers NUM_WORKERS]
+run_train.py: error: unrecognized arguments: --policy.type=act --policy.chunk_size=100 --policy.n_obs_steps=1 --policy.kl_weight=10 --policy.optimizer_lr=1e-5 --policy.push_to_hub=false --dataset.repo_id=lerobot/libero --dataset.episodes=[392,394,395,401,415,424,445,455,495,500,524,530,544,545,550,557,558,565,580,598,604,612,616,618,629,637,641,643,649,673,676,688,691,692,704,707,721,740,741,747,751,763,764,786,789,796,804,805] --dataset.use_imagenet_stats=false --env.type=libero --env.task=libero_goal --env.task_ids=[1] --seed=1000 --trackio.enable=false
+usage: run_train.py [-h] --steps STEPS [--batch_size BATCH_SIZE] --output_dir
+                    OUTPUT_DIR [--save_freq SAVE_FREQ]
+                    [--num_workers NUM_WORKERS]
+run_train.py: error: unrecognized arguments: --policy.type=act --policy.chunk_size=100 --policy.n_obs_steps=1 --policy.kl_weight=10 --policy.optimizer_lr=1e-5 --policy.push_to_hub=false --dataset.repo_id=lerobot/libero --dataset.episodes=[392,394,395,401,415,424,445,455,495,500,524,530,544,545,550,557,558,565,580,598,604,612,616,618,629,637,641,643,649,673,676,688,691,692,704,707,721,740,741,747,751,763,764,786,789,796,804,805] --dataset.use_imagenet_stats=false --env.type=libero --env.task=libero_goal --env.task_ids=[1] --seed=1000 --trackio.enable=false
+Traceback (most recent call last):
+  File "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/torch/utils/data/dataloader.py", line 1310, in _try_get_data
+    data = self._data_queue.get(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/queue.py", line 180, in get
+    self.not_empty.wait(remaining)
+  File "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/threading.py", line 359, in wait
+    gotit = waiter.acquire(True, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/torch/utils/data/_utils/signal_handling.py", line 73, in handler
+    _error_if_any_worker_fails()
+RuntimeError: DataLoader worker (pid 159862) exited unexpectedly with exit code 2. Details are lost due to multiprocessing. Rerunning with num_workers=0 may give better error trace.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/ubt/libero-il-lab/run_train.py", line 53, in <module>
+    train_fn()
+  File "/home/ubt/lerobot/src/lerobot/configs/parser.py", line 473, in wrapper_inner
+    response = fn(cfg, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubt/lerobot/src/lerobot/scripts/lerobot_train.py", line 871, in train
+    batch = next(dl_iter)
+            ^^^^^^^^^^^^^
+  File "/home/ubt/lerobot/src/lerobot/utils/utils.py", line 300, in cycle
+    yield next(iterator)
+          ^^^^^^^^^^^^^^
+  File "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/accelerate/data_loader.py", line 575, in __iter__
+    current_batch = next(dataloader_iter)
+                    ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/torch/utils/data/dataloader.py", line 741, in __next__
+    data = self._next_data()
+           ^^^^^^^^^^^^^^^^^
+  File "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/torch/utils/data/dataloader.py", line 1524, in _next_data
+    idx, data = self._get_data()
+                ^^^^^^^^^^^^^^^^
+  File "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/torch/utils/data/dataloader.py", line 1473, in _get_data
+    success, data = self._try_get_data()
+                    ^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/torch/utils/data/dataloader.py", line 1323, in _try_get_data
+    raise RuntimeError(
+RuntimeError: DataLoader worker (pid(s) 159862) exited unexpectedly
+Training:   0%|          | 0/150 [00:03<?, ?step/s]

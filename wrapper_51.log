@@ -1,0 +1,34 @@
+nohup: 忽略输入
+[task2] 训练失败, 跳过
+    "--dataset.episodes=" + json.dumps(tt["episodes"], separators=(",", ":")),
+                                       ~~^^^^^^^^^^^^
+KeyError: 'episodes'
+[task3] 训练失败, 跳过
+    "--dataset.episodes=" + json.dumps(tt["episodes"], separators=(",", ":")),
+                                       ~~^^^^^^^^^^^^
+KeyError: 'episodes'
+[task4] 训练失败, 跳过
+    "--dataset.episodes=" + json.dumps(tt["episodes"], separators=(",", ":")),
+                                       ~~^^^^^^^^^^^^
+KeyError: 'episodes'
+[task5] 训练失败, 跳过
+    "--dataset.episodes=" + json.dumps(tt["episodes"], separators=(",", ":")),
+                                       ~~^^^^^^^^^^^^
+KeyError: 'episodes'
+[task6] 训练失败, 跳过
+    "--dataset.episodes=" + json.dumps(tt["episodes"], separators=(",", ":")),
+                                       ~~^^^^^^^^^^^^
+KeyError: 'episodes'
+[task7] 训练失败, 跳过
+    "--dataset.episodes=" + json.dumps(tt["episodes"], separators=(",", ":")),
+                                       ~~^^^^^^^^^^^^
+KeyError: 'episodes'
+[task9] 训练失败, 跳过
+    "--dataset.episodes=" + json.dumps(tt["episodes"], separators=(",", ":")),
+                                       ~~^^^^^^^^^^^^
+KeyError: 'episodes'
+[task10] 训练失败, 跳过
+    "--dataset.episodes=" + json.dumps(tt["episodes"], separators=(",", ":")),
+                                       ~~^^^^^^^^^^^^
+KeyError: 'episodes'
+WRAPPER DONE
