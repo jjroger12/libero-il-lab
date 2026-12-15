@@ -1,0 +1,9 @@
+[lab] use_imagenet_stats=false | num_workers=0 | arm=act | chunk=10
+WARNING:lerobot.utils.import_utils:Could not load this library: /home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/torchcodec/libtorchcodec_image.so
+'torchcodec' is installed but cannot decode videos (see the error above). Falling back to 'pyav' as a default decoder.
+WARNING:lerobot.utils.import_utils:Could not load this library: /home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/torchcodec/libtorchcodec_image.so
+'torchcodec' is installed but cannot decode videos (see the error above). Falling back to 'pyav' as a default decoder.
+WARNING:lerobot.configs.policies:Device 'None' is not available. Switching to 'cuda'.
+error: `policy`: Could not decode the value into any of the given types:
+    PreTrainedConfig: Couldn't instantiate class ACTConfig using the given arguments.
+

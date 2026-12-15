@@ -1,0 +1,7 @@
+[1900] rc=0 INFO 2026-12-10 15:16:23 bot_eval.py:912 Success rate 68.0% (34/50 episodes, 95% Wilson interval 54.2% to 79.2%)
+[1900] dir=outputs/eval_goal_1_1210_1514 videos=50
+[950] rc=0 INFO 2026-12-10 15:18:09 bot_eval.py:912 Success rate 66.0% (33/50 episodes, 95% Wilson interval 52.2% to 77.6%)
+[950] dir=outputs/eval_goal_1_1210_1516 videos=50
+源码已还原 (显式)
+WRAPPER DONE
+[trap] 源码已还原

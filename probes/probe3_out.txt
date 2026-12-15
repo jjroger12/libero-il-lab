@@ -1,0 +1,42 @@
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+WARNING:robosuite_logs:No private macro file found!
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+WARNING:robosuite_logs:It is recommended to use a private macro file
+[robosuite WARNING] To setup, run: python /home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+WARNING:robosuite_logs:To setup, run: python /home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py
+
+==============================================================
+== 1. 定位本地 lerobot 与 ACTPolicy
+==============================================================
+lerobot 包路径: /home/ubt/lerobot/src/lerobot
+act 子模块: ['configuration_act', 'modeling_act', 'processor_act']
+ACTPolicy 来自: lerobot.policies.act.modeling_act
+策略加载成功
+
+==============================================================
+== 2. 运行时 normalizer 统计量 (注入是否被消费?)
+==============================================================
+
+==============================================================
+== 3. 真实观测 -> 预处理前后图像形态
+==============================================================
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Local assets not found. Downloading from HuggingFace Hub...
+Assets already downloaded at /home/ubt/.cache/libero/assets
+--- 预处理前 ---
+observation.images.image: (1, 256, 256, 3) torch.uint8 min=0 max=232
+observation.images.image2: (1, 256, 256, 3) torch.uint8 min=0 max=227
+
+==============================================================
+== 4. 视觉敏感度 (固定种子, 消除 VAE 采样随机性)
+==============================================================
+select_action 需要预处理后的输入: RuntimeError
+[real] 失败: TypeError: 'NoneType' object is not callable
+[zeros] 失败: TypeError: 'NoneType' object is not callable
+[noise] 失败: TypeError: 'NoneType' object is not callable
+
+==============================================================
+== 5. 策略输出动作 z 分数 (对照训练动作统计量)
+==============================================================
+
+完成

@@ -1,0 +1,5 @@
+[950] rc=0 INFO 2026-12-10 15:49:00 bot_eval.py:912 Success rate 96.0% (48/50 episodes, 95% Wilson interval 86.5% to 98.9%)
+[author] 无变体, 跳过
+[task8] 无变体, 跳过
+[n25] rc=0 INFO 2026-12-10 15:50:24 bot_eval.py:912 Success rate 92.0% (46/50 episodes, 95% Wilson interval 81.2% to 96.8%)
+WRAPPER DONE

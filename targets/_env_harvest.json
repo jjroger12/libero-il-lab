@@ -1,0 +1,32 @@
+{
+ "0": [
+  "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/libero/libero/./bddl_files/libero_goal/open_the_middle_drawer_of_the_cabinet.bddl"
+ ],
+ "1": [
+  "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/libero/libero/./bddl_files/libero_goal/put_the_bowl_on_the_stove.bddl"
+ ],
+ "2": [
+  "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/libero/libero/./bddl_files/libero_goal/put_the_wine_bottle_on_top_of_the_cabinet.bddl"
+ ],
+ "3": [
+  "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/libero/libero/./bddl_files/libero_goal/open_the_top_drawer_and_put_the_bowl_inside.bddl"
+ ],
+ "4": [
+  "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/libero/libero/./bddl_files/libero_goal/put_the_bowl_on_top_of_the_cabinet.bddl"
+ ],
+ "5": [
+  "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/libero/libero/./bddl_files/libero_goal/push_the_plate_to_the_front_of_the_stove.bddl"
+ ],
+ "6": [
+  "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/libero/libero/./bddl_files/libero_goal/put_the_cream_cheese_in_the_bowl.bddl"
+ ],
+ "7": [
+  "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/libero/libero/./bddl_files/libero_goal/turn_on_the_stove.bddl"
+ ],
+ "8": [
+  "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/libero/libero/./bddl_files/libero_goal/put_the_bowl_on_the_plate.bddl"
+ ],
+ "9": [
+  "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/libero/libero/./bddl_files/libero_goal/put_the_wine_bottle_on_the_rack.bddl"
+ ]
+}

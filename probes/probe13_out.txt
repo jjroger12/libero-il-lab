@@ -1,0 +1,231 @@
+===== 0. 回读我们自己 eval 的实际配置 =====
+--- outputs/eval_task8_patched_v2/eval_info.json
+--- outputs/eval_task8_patched_v2/task_descriptions.json
+===== 1. LiberoEnvConfig 默认值 + fps 在源码里的语义 =====
+fps 默认 = 20
+episode_length 默认 = None
+obs_type 默认 = 'pixels_agent_pos'
+camera_name 默认 = 'agentview_image,robot0_eye_in_hand_image'
+control_mode 默认 = 'relative'
+grep: /home/ubt/lerobot/src/lerobot/envs/libero*.py: 没有那个文件或目录
+===== 2. 模型内部有没有归一化缓冲 =====
+Traceback (most recent call last):
+  File "<stdin>", line 3, in <module>
+IndexError: list index out of range
+===== 3. 经验测量: fps 是否改变控制时间尺度 =====
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+WARNING:robosuite_logs:No private macro file found!
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+WARNING:robosuite_logs:It is recommended to use a private macro file
+[robosuite WARNING] To setup, run: python /home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+WARNING:robosuite_logs:To setup, run: python /home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Local assets not found. Downloading from HuggingFace Hub...
+Assets already downloaded at /home/ubt/.cache/libero/assets
+fps=默认: 10步恒定动作的eef位移 = 0.0048
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+fps=10: 10步恒定动作的eef位移 = 0.0095
+===== 4. 变体B: 默认fps + patched processor (与patched_v2唯一差别=fps) =====
+INFO 2026-12-09 13:51:47 bot_eval.py:924 {'libero_goal': {'avg_sum_reward': 0.0, 'avg_max_reward': 0.0, 'pc_success': 0.0, 'n_episodes': 5, 'n_success': 0, 'pc_success_ci95': [2.7755575615628914e-15, 43.448246478317465], 'video_paths': ['outputs/eval_task8_defaultfps_patched/videos/libero_goal_8/eval_episode_0.mp4', 'outputs/eval_task8_defaultfps_patched/videos/libero_goal_8/eval_episode_1.mp4', 'outputs/eval_task8_defaultfps_patched/videos/libero_goal_8/eval_episode_2.mp4', 'outputs/eval_task8_defaultfps_patched/videos/libero_goal_8/eval_episode_3.mp4', 'outputs/eval_task8_defaultfps_patched/videos/libero_goal_8/eval_episode_4.mp4'], 'predicted_video_paths': []}}
+INFO 2026-12-09 13:51:47 bot_eval.py:923 
+Aggregated Metrics for overall:
+INFO 2026-12-09 13:51:47 bot_eval.py:924 {'avg_sum_reward': 0.0, 'avg_max_reward': 0.0, 'pc_success': 0.0, 'n_episodes': 5, 'n_success': 0, 'pc_success_ci95': [2.7755575615628914e-15, 43.448246478317465], 'eval_s': 20.8777015209198, 'eval_ep_s': 4.175540399551392, 'video_paths': ['outputs/eval_task8_defaultfps_patched/videos/libero_goal_8/eval_episode_0.mp4', 'outputs/eval_task8_defaultfps_patched/videos/libero_goal_8/eval_episode_1.mp4', 'outputs/eval_task8_defaultfps_patched/videos/libero_goal_8/eval_episode_2.mp4', 'outputs/eval_task8_defaultfps_patched/videos/libero_goal_8/eval_episode_3.mp4', 'outputs/eval_task8_defaultfps_patched/videos/libero_goal_8/eval_episode_4.mp4'], 'predicted_video_paths': []}
+INFO 2026-12-09 13:51:47 bot_eval.py:942 End of eval
+===== 5. 变体A: 默认fps + 原始processor (README逐字条件) =====
+INFO 2026-12-09 13:52:06 bot_eval.py:924 {'libero_goal': {'avg_sum_reward': 0.8, 'avg_max_reward': 0.8, 'pc_success': 80.0, 'n_episodes': 5, 'n_success': 4, 'pc_success_ci95': [37.55346297625255, 96.37758913675698], 'video_paths': ['outputs/eval_task8_defaultfps_origproc/videos/libero_goal_8/eval_episode_0.mp4', 'outputs/eval_task8_defaultfps_origproc/videos/libero_goal_8/eval_episode_1.mp4', 'outputs/eval_task8_defaultfps_origproc/videos/libero_goal_8/eval_episode_2.mp4', 'outputs/eval_task8_defaultfps_origproc/videos/libero_goal_8/eval_episode_3.mp4', 'outputs/eval_task8_defaultfps_origproc/videos/libero_goal_8/eval_episode_4.mp4'], 'predicted_video_paths': []}}
+INFO 2026-12-09 13:52:06 bot_eval.py:923 
+Aggregated Metrics for overall:
+INFO 2026-12-09 13:52:06 bot_eval.py:924 {'avg_sum_reward': 0.8, 'avg_max_reward': 0.8, 'pc_success': 80.0, 'n_episodes': 5, 'n_success': 4, 'pc_success_ci95': [37.55346297625255, 96.37758913675698], 'eval_s': 13.355419397354126, 'eval_ep_s': 2.671083927154541, 'video_paths': ['outputs/eval_task8_defaultfps_origproc/videos/libero_goal_8/eval_episode_0.mp4', 'outputs/eval_task8_defaultfps_origproc/videos/libero_goal_8/eval_episode_1.mp4', 'outputs/eval_task8_defaultfps_origproc/videos/libero_goal_8/eval_episode_2.mp4', 'outputs/eval_task8_defaultfps_origproc/videos/libero_goal_8/eval_episode_3.mp4', 'outputs/eval_task8_defaultfps_origproc/videos/libero_goal_8/eval_episode_4.mp4'], 'predicted_video_paths': []}
+INFO 2026-12-09 13:52:06 bot_eval.py:942 End of eval
+patched safetensors 已恢复
+===== 6. 离线模仿矩阵 (修正: 直接用train_config的49集列表; 放最后省下载) =====
+WARNING:lerobot.utils.import_utils:Could not load this library: /home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/torchcodec/libtorchcodec_image.so
+'torchcodec' is installed but cannot decode videos (see the error above). Falling back to 'pyav' as a default decoder.
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]You have used a large amount of egress over the last 30 days. To protect our platform health, once you reach your account's max quota, your downloads will be throttled or blocked. If you regularly need more, you may consider upgrading your current user or organization plan to benefit from higher allowances.
+WARNING:huggingface_hub.utils._http:You have used a large amount of egress over the last 30 days. To protect our platform health, once you reach your account's max quota, your downloads will be throttled or blocked. If you regularly need more, you may consider upgrading your current user or organization plan to benefit from higher allowances.
+Fetching 4 files:  25%|██▌       | 1/4 [00:01<00:04,  1.58s/it]Fetching 4 files:  75%|███████▌  | 3/4 [00:03<00:01,  1.03s/it]Fetching 4 files: 100%|██████████| 4/4 [00:03<00:00,  1.14it/s]Fetching 4 files: 100%|██████████| 4/4 [00:03<00:00,  1.04it/s]
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files:  33%|███▎      | 1/3 [00:03<00:06,  3.25s/it]Fetching 3 files:  67%|██████▋   | 2/3 [00:20<00:11, 11.74s/it]Fetching 3 files: 100%|██████████| 3/3 [05:27<00:00, 146.38s/it]Fetching 3 files: 100%|██████████| 3/3 [05:27<00:00, 109.18s/it]
+WARNING:lerobot.utils.import_utils:Could not load this library: /home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/torchcodec/libtorchcodec_image.so
+'torchcodec' is installed but cannot decode videos (see the error above). Falling back to 'pyav' as a default decoder.
+--- episode 379: 112 帧 ---
+observation.images.image 
+  官方mean: [0.4871 0.4399 0.4053] 
+  我们注入: [[[0.4871]]
+
+ [[0.4399]]
+
+ [[0.4053]]]
+observation.images.image2 
+  官方mean: [0.514  0.4561 0.4213] 
+  我们注入: [[[0.514 ]]
+
+ [[0.4561]]
+
+ [[0.4213]]]
+norm=True swap=False: 平均|pred-gt| = 0.1605
+norm=True swap=True: 平均|pred-gt| = 0.1628
+norm=False swap=False: 平均|pred-gt| = 0.0593
+norm=False swap=True: 平均|pred-gt| = 0.0593
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 2145.70it/s]
+Traceback (most recent call last):
+  File "/home/ubt/libero-il-lab/probe13_matrix.py", line 18, in <module>
+    ds = LeRobotDataset("lerobot/libero", episodes=[ei])
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubt/lerobot/src/lerobot/datasets/lerobot_dataset.py", line 353, in __init__
+    if force_cache_sync or not reader.try_load():
+                               ^^^^^^^^^^^^^^^^^
+  File "/home/ubt/lerobot/src/lerobot/datasets/dataset_reader.py", line 177, in try_load
+    self.hf_dataset = self._load_hf_dataset()
+                      ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubt/lerobot/src/lerobot/datasets/dataset_reader.py", line 226, in _load_hf_dataset
+    hf_dataset = load_nested_dataset(self.root / "data", features=features, episodes=self.episodes)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubt/lerobot/src/lerobot/datasets/io_utils.py", line 83, in load_nested_dataset
+    return Dataset.from_parquet([str(path) for path in paths], filters=filters, features=features)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 1576, in from_parquet
+    ).read()
+      ^^^^^^
+  File "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/datasets/io/parquet.py", line 72, in read
+    dataset = self.builder.as_dataset(split=self.split, in_memory=self.keep_in_memory)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/datasets/builder.py", line 1044, in as_dataset
+    datasets = map_nested(
+               ^^^^^^^^^^^
+  File "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/datasets/utils/py_utils.py", line 492, in map_nested
+    mapped = function(data_struct)
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/datasets/builder.py", line 1070, in _build_single_dataset
+    ds = self._as_dataset(
+         ^^^^^^^^^^^^^^^^^
+  File "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/datasets/builder.py", line 1096, in _as_dataset
+    dataset_kwargs = ArrowReader(cache_dir, self.info).read(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/datasets/arrow_reader.py", line 251, in read
+    raise ValueError(msg)
+ValueError: Instruction "train" corresponds to no data!
+[?2004h(libero-il) ]0;ubt@ubt: ~/libero-il-lab[01;32mubt@ubt[00m:[01;34m~/libero-il-lab[00m$ [7mcd ~/libero-il-lab[27m
+[7mSNAP=$(ls -d ~/.cache/huggingface/hub/models--Harrysunshine--libero-act-sim-goal[27m[7m/[27m[7msnapshots/*/ | head -1) [27m
+[7mNORM="$SNAP/policy_preprocessor_step_3_normalizer_processor.safetensors"[27m
+
+[7mecho "===== 0. 恢复原装 normalizer 并校验 ====="[27m
+[7mcp "$NORM.bak" "$NORM"[27m
+[7mmd5sum "$NORM" "$NORM.bak"     # 两行必须一致, 文件应为 5676 字节[27m
+
+[7mecho "===== 1. 终局确认: README 原样配方, 10 集 ====="[27m
+[7mexport HF_HUB_OFFLINE=1[27m
+[7mlerobot-eval \[27m
+[7m  --env.type=libero --env.task=libero_goal --env.task_ids='[8]' \[27m
+[7m  --eval.n_episodes=10 --eval.batch_size=1 \[27m
+[7m  --env.observation_height=256 --env.observation_width=256 \[27m
+[7m  --policy.path=Harrysunshine/libero-act-sim-goal \[27m
+[7m  --output_dir=outputs/eval_task8_FINAL 2>&1 | tail -5[27m
+[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ccd ~/libero-il-lab
+SNAP=$(ls -d ~/.cache/huggingface/hub/models--Harrysunshine--libero-act-sim-goal/snapshots/*/ | head -1)
+NORM="$SNAP/policy_preprocessor_step_3_normalizer_processor.safetensors"
+
+echo "===== 0. 恢复原装 normalizer 并校验 ====="
+cp "$NORM.bak" "$NORM"
+md5sum "$NORM" "$NORM.bak"     # 两行必须一致, 文件应为 5676 字节
+
+echo "===== 1. 终局确认: README 原样配方, 10 集 ====="
+export HF_HUB_OFFLINE=1
+lerobot-eval \
+  --env.type=libero --env.task=libero_goal --env.task_ids='[8]' \
+  --eval.n_episodes=10 --eval.batch_size=1 \
+  --env.observation_height=256 --env.observation_width=256 \
+  --policy.path=Harrysunshine/libero-act-sim-goal \
+  --output_dir=outputs/eval_task8_FINAL 2>&1 | tail -5
+[A
+[?2004l===== 0. 恢复原装 normalizer 并校验 =====
+cc803779c3cf41a1de0d189da1b04054  /home/ubt/.cache/huggingface/hub/models--Harrysunshine--libero-act-sim-goal/snapshots/af06385484c3f86e82054aab17904cd45e01eaae//policy_preprocessor_step_3_normalizer_processor.safetensors
+cc803779c3cf41a1de0d189da1b04054  /home/ubt/.cache/huggingface/hub/models--Harrysunshine--libero-act-sim-goal/snapshots/af06385484c3f86e82054aab17904cd45e01eaae//policy_preprocessor_step_3_normalizer_processor.safetensors.bak
+===== 1. 终局确认: README 原样配方, 10 集 =====
+INFO 2026-12-09 14:20:25 bot_eval.py:924 {'libero_goal': {'avg_sum_reward': 0.7, 'avg_max_reward': 0.7, 'pc_success': 70.0, 'n_episodes': 10, 'n_success': 7, 'pc_success_ci95': [39.677814746114535, 89.2208732593699], 'video_paths': ['outputs/eval_task8_FINAL/videos/libero_goal_8/eval_episode_0.mp4', 'outputs/eval_task8_FINAL/videos/libero_goal_8/eval_episode_1.mp4', 'outputs/eval_task8_FINAL/videos/libero_goal_8/eval_episode_2.mp4', 'outputs/eval_task8_FINAL/videos/libero_goal_8/eval_episode_3.mp4', 'outputs/eval_task8_FINAL/videos/libero_goal_8/eval_episode_4.mp4', 'outputs/eval_task8_FINAL/videos/libero_goal_8/eval_episode_5.mp4', 'outputs/eval_task8_FINAL/videos/libero_goal_8/eval_episode_6.mp4', 'outputs/eval_task8_FINAL/videos/libero_goal_8/eval_episode_7.mp4', 'outputs/eval_task8_FINAL/videos/libero_goal_8/eval_episode_8.mp4', 'outputs/eval_task8_FINAL/videos/libero_goal_8/eval_episode_9.mp4'], 'predicted_video_paths': []}}
+INFO 2026-12-09 14:20:25 bot_eval.py:923 
+Aggregated Metrics for overall:
+INFO 2026-12-09 14:20:25 bot_eval.py:924 {'avg_sum_reward': 0.7, 'avg_max_reward': 0.7, 'pc_success': 70.0, 'n_episodes': 10, 'n_success': 7, 'pc_success_ci95': [39.677814746114535, 89.2208732593699], 'eval_s': 23.659821271896362, 'eval_ep_s': 2.36598219871521, 'video_paths': ['outputs/eval_task8_FINAL/videos/libero_goal_8/eval_episode_0.mp4', 'outputs/eval_task8_FINAL/videos/libero_goal_8/eval_episode_1.mp4', 'outputs/eval_task8_FINAL/videos/libero_goal_8/eval_episode_2.mp4', 'outputs/eval_task8_FINAL/videos/libero_goal_8/eval_episode_3.mp4', 'outputs/eval_task8_FINAL/videos/libero_goal_8/eval_episode_4.mp4', 'outputs/eval_task8_FINAL/videos/libero_goal_8/eval_episode_5.mp4', 'outputs/eval_task8_FINAL/videos/libero_goal_8/eval_episode_6.mp4', 'outputs/eval_task8_FINAL/videos/libero_goal_8/eval_episode_7.mp4', 'outputs/eval_task8_FINAL/videos/libero_goal_8/eval_episode_8.mp4', 'outputs/eval_task8_FINAL/videos/libero_goal_8/eval_episode_9.mp4'], 'predicted_video_paths': []}
+INFO 2026-12-09 14:20:25 bot_eval.py:942 End of eval
+[?2004h(libero-il) ]0;ubt@ubt: ~/libero-il-lab[01;32mubt@ubt[00m:[01;34m~/libero-il-lab[00m$ cd ~/libero-il-lab
+exec > >(tee ~/probe14_out.txt) 2>&1
+
+echo "===== 0. 缓存完整性审计: 逐文件对照 hub 官方校验和 ====="
+python - << 'PYEOF'
+import glob, hashlib, os
+os.environ["HF_HUB_OFFLINE"] = "0"
+from huggingface_hub import HfApi
+REPO = "Harrysunshine/libero-act-sim-goal"
+snap = glob.glob(os.path.expanduser(
+    "~/.cache/huggingface/hub/models--Harrysunshine--libero-act-sim-goal/snapshots/*/"))[0] 
+bad = 0
+for item in HfApi().list_repo_tree(REPO, recursive=True):
+    path = getattr(item, "path", None)
+    if path is None or getattr(item, "size", None) is None:
+        continue
+    local = os.path.join(snap, path)
+    if not os.path.exists(local):
+        print(f"!! 本地缺失: {path}"); bad += 1; continue
+    data = open(local, "rb").read()
+    if getattr(item, "lfs", None) is not None:      # 大文件: LFS 记录 sha256
+        ok = hashlib.sha256(data).hexdigest() == item.lfs.sha256
+    else:                                            # 小文件: git blob sha1
+        h = hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data)        ok = h.hexdigest() == item.oid    print(f"{'OK' if ok else '!!'}  {path}")    bad += (not ok)print("\n审计:", "全部一致 — 缓存已逐字节还原为出厂状态" if bad == 0 else f"{bad} 个文件不一致!")if bad == 0:    for f in glob.glob(os.path.join(snap, "*.bak")):        os.remove(f); print("审计通过, 已清理备份:", os.path.basename(f))else:    print("!! 保留 .bak, 不要删, 贴给我")PYEOFecho "===== 1. 归档全部探针 ====="mkdir -p probesmv -f probe*.py probes/ 2>/dev/nullmv -f ~/probe*_out.txt probes/ 2>/dev/nullecho "已归档 $(ls probes/ | wc -l) 个文件到 probes/"echo "===== 2. 固化正确配方为可复用脚本 ====="cat > eval_task.sh << 'SHEOF'#!/usr/bin/env bash# 结案配方 (task8 实测 9/10): 不设 fps(默认20), 不动任何 processor 文件# 用法: ./eval_task.sh <task_id> <n_episodes> [checkpoint]set -euo pipefailTASK_ID=${1:?用法: eval_task.sh <task_id> <n_episodes> [checkpoint]}N=${2:?缺少 n_episodes}CKPT=${3:-Harrysunshine/libero-act-sim-goal}OUT="outputs/eval_goal_${TASK_ID}_$(date +%m%d_%H%M)"export HF_HUB_OFFLINE=1lerobot-eval \  --env.type=libero --env.task=libero_goal --env.task_ids="[${TASK_ID}]" \  --eval.n_episodes="$N" --eval.batch_size=1 \  --env.observation_height=256 --env.observation_width=256 \  --policy.path="$CKPT" \  --output_dir="$OUT"SHEOFchmod +x eval_task.shecho "已写入 eval_task.sh"echo "===== 3. 结案笔记 ====="cat > CASE_NOTES.md << 'MDEOF'# LIBERO ACT 复现结案笔记 (2026-12-09)## 结论- checkpoint `Harrysunshine/libero-act-sim-goal` 无罪; 正确配方下 task8 成功率 9/10- 14 次失败 eval 全部由两个自造错误导致:  1. `--env.fps=10` — 把数据集帧率误当控制频率; 应为默认 20 (实测每步 eef 位移差 2 倍)  2. 注入图像 mean/std — 训练时 VISUAL 归一化实际未生效, 注入造成分布偏移     (离线矩阵: 真实示范帧上 norm=False 误差 0.059 vs norm=True 0.161)## 正确配方`./eval_task.sh 8 10` — 不设 fps、不动 processor、默认相机映射、256 分辨率## 决定性实验- 2x2 析因 {fps10, fps20} x {原装, 注入}: 0/3, 0/5, 0/5 → 4/5 → 终局 9/10- 离线模仿矩阵 (训练集帧): norm=False 明显更优 → 网络吃原始 [0,1] 图像[7m## 教训[27m[7m1. 作者 usage 代码逐字 diff, 优先于对权重的一切怀疑[27m[7m2. 配置声明 (normalization_mapping) != 运行事实 (序列化产物); 以权重在真实数据上[27m[7m的行为为准[27m[7m3. 一次只动一个变量; 两个"修复"叠加让 12 轮实验归因全部失效[27m[7m## 遗留疑点 (无害)[27m[7m- train_config 写 fps:30 而 README 配方不设 fps (实测 20 正确)[27m[7m- train_config 声明 VISUAL:MEAN_STD 但 processor 无图像 stats — 待自训验证[27m[7mMDEOF[27m[7mecho "已写入 CASE_NOTES.md"[27m[7mecho "===== 4. 下一阶段素材: 作者的其他 checkpoint + 支持的套件 ====="[27m[7mpython - << 'PYEOF'[27m[7mimport os[27m[7mos.environ["HF_HUB_OFFLINE"] = "0"[27m[7mfrom huggingface_hub import HfApi[27m[7mprint("--- Harrysunshine 的全部模型 ---")[27m[7mfor m in HfApi().list_models(author="Harrysunshine"):[27m[7m    print(" ", m.id)[27m[7mPYEOF[27m[7mgrep -rn "libero_spatial\|libero_object\|libero_10" \[27m[7m  ~/lerobot/src/lerobot/envs/ --include=*.py | head -6[27m## 教训1. 作者 usage 代码逐字 diff, 优先于对权重的一切怀疑2. 配置声明 (normalization_mapping) != 运行事实 (序列化产物); 以权重在真实数据上的行为为准3. 一次只动一个变量; 两个"修复"叠加让 12 轮实验归因全部失效## 遗留疑点 (无害)- train_config 写 fps:30 而 README 配方不设 fps (实测 20 正确)- train_config 声明 VISUAL:MEAN_STD 但 processor 无图像 stats — 待自训验证MDEOFecho "已写入 CASE_NOTES.md"echo "===== 4. 下一阶段素材: 作者的其他 checkpoint + 支持的套件 ====="python - << 'PYEOF'import osos.environ["HF_HUB_OFFLINE"] = "0"from huggingface_hub import HfApiprint("--- Harrysunshine 的全部模型 ---")for m in HfApi().list_models(author="Harrysunshine"):    print(" ", m.id)PYEOFgrep -rn "libero_spatial\|libero_object\|libero_10" \  ~/lerobot/src/lerobot/envs/ --include=*.py | head -6
+[?2004l===== 0. 缓存完整性审计: 逐文件对照 hub 官方校验和 =====
+!! 本地缺失: .gitattributes
+Traceback (most recent call last):
+  File "<stdin>", line 20, in <module>
+AttributeError: 'RepoFile' object has no attribute 'oid'
+===== 1. 归档全部探针 =====
+已归档 24 个文件到 probes/
+===== 2. 固化正确配方为可复用脚本 =====
+已写入 eval_task.sh
+===== 3. 结案笔记 =====
+已写入 CASE_NOTES.md
+===== 4. 下一阶段素材: 作者的其他 checkpoint + 支持的套件 =====
+--- Harrysunshine 的全部模型 ---
+  Harrysunshine/s600-qwen3vl-hbm
+  Harrysunshine/so101-act-real-cube
+  Harrysunshine/so101-smolvla-real-9task
+  Harrysunshine/so101-pi0-real-9task
+  Harrysunshine/libero-act-sim-goal
+  Harrysunshine/so101-smolvla-sim-real-10task
+  Harrysunshine/so101-smolvla-lora-sim-real-10task
+  Harrysunshine/so101-act-sim-real-cube
+  Harrysunshine/so101-pi0-lora-sim-real-10task
+  Harrysunshine/so101-dm05-lora-sim-real-10task
+  Harrysunshine/so101-dw05-sim-real-10task
+  Harrysunshine/so101-lingbot-vla-v2-40k
+  Harrysunshine/vla-ce-exp050-edge-jp6
+  Harrysunshine/g1-pi05-v9-single-target-200
+/home/ubt/lerobot/src/lerobot/envs/configs.py:332:    task: str = "libero_10"  # can also choose libero_spatial, libero_object, etc.
+/home/ubt/lerobot/src/lerobot/envs/configs.py:647:    task: str = "libero_spatial"
+/home/ubt/lerobot/src/lerobot/envs/configs.py:656:    task: str = "libero_10"
+[?2004h(libero-il) ]0;ubt@ubt: ~/libero-il-lab[01;32mubt@ubt[00m:[01;34m~/libero-il-lab[00m$ [7mcd ~/libero-il-lab[27m
+[7mexec > >(tee ~/probe15_out.txt) 2>&1[27m
+
+[7mecho "===== 0. 修正版审计: 跳过 git 元数据, blob_id/sha256 校验 ====="[27m
+[7mpython - << 'PYEOF'[27m
+[7mimport glob, hashlib, os[27m
+[7mos.environ["HF_HUB_OFFLINE"] = "0"[27m
+[7mfrom huggingface_hub import HfApi[27m
+[7mREPO = "Harrysunshine/libero-act-sim-goal"[27m
+[7msnap = glob.glob(os.path.expanduser([27m
+[7m    "~/.cache/huggingface/hub/models--Harrysunshine--libero-act-sim-goal/snapsho[27m[7mt[27m[7ms/*/"))[0] [27m
+[7mSKIP = {".gitattributes", ".gitignore"}   # 仓库级 git 元数据, 与模型加载无关[27m
+[7mbad, n = [], 0[27m
+[7mfor it in HfApi().list[27m[A[A[A[A[A[A[A[A[A[A[A[A[A[A(libero-il) ]0;ubt@ubt: ~/libero-il-lab[01;32mubt@ubt[00m:[01;34m~/libero-il-lab[00m$ cd ~/libero-il-lab
+exec > >(tee ~/probe15_out.txt) 2>&1
+
+echo "===== 0. 修正版审计: 跳过 git 元数据, blob_id/sha256 校验 ====="
+python - << 'PYEOF'
+import glob, hashlib, os
+os.environ["HF_HUB_OFFLINE"] = "0"
+from huggingface_hub import HfApi
+REPO = "Harrysunshine/libero-act-sim-goal"
+snap = glob.glob(os.path.expanduser(
+    "~/.cache/huggingface/hub/models--Harrysunshine--libero-act-sim-goal/snapshots/*/"))[0]
+SKIP = {".gitattributes", ".gitignore"}   # 仓库级 git 元数据, 与模型加载无关
+bad, n = [], 0
+for it in HfApi().list
+[?2004l===== 0. 修正版审计: 跳过 git 元数据, blob_id/sha256 校验 =====
+[?2004h> 

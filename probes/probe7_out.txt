@@ -1,0 +1,39 @@
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+WARNING:robosuite_logs:No private macro file found!
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+WARNING:robosuite_logs:It is recommended to use a private macro file
+[robosuite WARNING] To setup, run: python /home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+WARNING:robosuite_logs:To setup, run: python /home/ubt/miniconda3/envs/libero-il/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py
+
+==============================================================
+== 1. 加载 policy + pipeline (JSON 已还原)
+==============================================================
+stats: 9 键 | state: ['observation.state'] | action: ['action'] | image: ['observation.images.image', 'observation.images.image2']
+_tensor_stats: 9 键 | state: ['observation.state'] | action: ['action'] | image: ['observation.images.image', 'observation.images.image2']
+
+==============================================================
+== 2. 真实 eval 链路: env -> 转换器 -> 管线
+==============================================================
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Local assets not found. Downloading from HuggingFace Hub...
+Assets already downloaded at /home/ubt/.cache/libero/assets
+已应用 lerobot.envs.utils.preprocess_observation
+转换后 observation.observation.images.image: (1, 256, 256, 3) torch.float32 mean=117.0934 min=0.0000 max=232.0000
+转换后 observation.observation.images.image2: (1, 256, 256, 3) torch.float32 mean=114.2968 min=0.0000 max=227.0000
+--- 管线输出 = 真实进网络形态 ---
+observation.observation.images.image: (1, 256, 256, 3) mean=117.0935 std=53.1430 min=0.0000 max=232.0000
+observation.observation.images.image2: (1, 256, 256, 3) mean=114.2968 std=64.1372 min=0.0000 max=227.0000
+
+==============================================================
+== 3. 手工格式整集 rollout (bug 已修复)
+==============================================================
+step 格式: torch(1,A)cpu | 返回值数量: 5
+step 0: max|a|=1.316 max|z|=6.7
+step 50: max|a|=0.492 max|z|=12.3
+step 100: max|a|=0.466 max|z|=8.8
+step 150: max|a|=0.504 max|z|=7.9
+step 200: max|a|=0.487 max|z|=4.8
+step 250: max|a|=0.528 max|z|=5.3
+最终 info: {'is_success': [False], 'task': ('put the bowl on the plate',), 'elapsed_steps': [300], 'metrics': {}}
+
+完成
